@@ -101,6 +101,11 @@ The following figures reflect the current project analysis and its documented KP
 - Review comments are predominantly in Portuguese; comment sentiment analysis is outside the scope of this project.
 - Findings represent the historical 2016–2018 dataset, not current Olist operating performance.
 
+## Authors & Contributors
+
+- **Bathula Vineeth** – [@vineethbathula343](https://github.com/vineethbathula343)
+- **Farzana Dudekula** – [@dudekulafarzana1999-byte](https://github.com/dudekulafarzana1999-byte)
+  
 ## Project Status
 
 The four dashboard screenshots are embedded below, the SQL analysis scripts are organised in the `sql/` folder, the cleaning decision log is available under `docs/`, and the downloadable Power BI report is published in the `v1.0.0` release.
