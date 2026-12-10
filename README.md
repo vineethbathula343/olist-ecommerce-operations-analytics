@@ -105,6 +105,7 @@ The following figures reflect the current project analysis and its documented KP
 
 - **Bathula Vineeth** – [@vineethbathula343](https://github.com/vineethbathula343)
 - **Farzana Dudekula** – [@dudekulafarzana1999-byte](https://github.com/dudekulafarzana1999-byte)
+  (Data Cleaning & SQL Analysis)
   
 ## Project Status
 
